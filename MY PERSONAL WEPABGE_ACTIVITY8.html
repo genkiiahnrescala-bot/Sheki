@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Transformation and Animation Demo</title>
+<style>
+/* Navigation Bar */
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background-color:pink;
+}
+nav{
+background-color:lightblue;
+padding:15px;
+}
+nav ul{
+list-style:none;
+margin:0;
+padding:0;
+display:flex;
+}
+nav ul li{
+margin-right:20px;
+}
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+nav ul li a:hover{
+color:lightpurple;
+}
+/* Transformation Example */
+.transform-box{
+width:200px;
+height:200px;
+background-image: url("Images/she.jpg");
+background-size: cover;
+background-position: center;
+text-align:center;
+line-height:150px;
+margin:40px auto;
+transition:1s;
+border-radius: 50%;
+}
+.transform-box:hover{
+transform: rotate(15deg) scale(1.2) translateY(-10px);
+}
+/* Animation Example */
+.animation-box{
+width:80px;
+height:125px;
+background-image: url("Images/juhoonbody.png");
+position:relative;
+animation: moveBox 16s infinite;
+margin:50px;
+margin-top:100px;
+background-size: cover;
+background-position: center;
+object-fit: contain;
+}
+.animation-box:hover {
+    animation: moveBox 16s infinite, jump 2s ease infinite;
+}
+
+
+@keyframes moveBox{
+0%{
+left:0;
+}
+50%{
+left:1000px;
+}
+100%{
+left:0;
+}
+}
+
+@keyframes jump {
+    0% {
+        transform: translateY(0);
+    }
+
+    30% {
+        transform: translateY(-60px);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+
+    70% {
+        transform: translateY(-30px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* DROPDOWN */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: -15px;
+
+    min-width: 150px;
+
+    background: #FFF0F5;
+    border: 2px solid #FFC0D9;
+    border-radius: 12px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px 15px;
+}
+
+.dropdown-content a:hover {
+    background: #FFC0D9;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+</style>
+</head>
+<body>
+<!-- Navigation Bar -->
+<nav>
+<ul>
+<li><a href="Animation_8.html">Home</a></li>
+<li><a href="about_me.hinlo.html">About</a></li>
+<li class="dropdown"><a href="GALLERY.html">Gallery</a>
+<div class="dropdown-content">
+<a href="GALLERY.html">Pictures</a>
+<a href="GALLERY.html">Videos</a>
+</div>
+</li>
+
+<li><a href="Activity5.html">Contact</a></li>
+</ul>
+</nav>
+<h1 style="text-align:center;"> She's Personal Webpage
+</h1>
+<!-- Transformation Section -->
+<div class="transform-box">
+</div>
+<p style="text-align: center;">Hi! I’m Shekinah, but you can call me She. Welcome to my personal webpage, where I share my hobbies, interests, favorite things, and little moments that make me who I am. I hope you enjoy exploring my world! ♡</p>
+
+<!-- Animation Section -->
+<div class="animation-box"></div>
+
+<h1 style="text-align:center;"> Sheki's Transitions and Animations
+</h1>
+</body>
+</html> 
