@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Transformation and Animation Demo</title>
+<style>
+/* Navigation Bar */
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background-color:pink;
+}
+nav{
+background-color:lightblue;
+padding:15px;
+}
+nav ul{
+list-style:none;
+margin:0;
+padding:0;
+display:flex;
+}
+nav ul li{
+margin-right:20px;
+}
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+nav ul li a:hover{
+color:lightpurple;
+}
+/* Transformation Example */
+.transform-box{
+width:400px;
+height:300px;
+background-color:royalblue;
+color:white;
+
+text-align:center;
+line-height:150px;
+margin:40px auto;
+transition:1s;
+}
+.transform-box:hover{
+transform: rotate(15deg) scale(1.2) translateY(-10px);
+}
+/* Animation Example */
+.animation-box{
+width:350px;
+height:200px;
+background-color:crimson;
+position:relative;
+animation: moveBox 4s infinite;
+margin:50px;
+}
+@keyframes moveBox{
+0%{
+left:0;
+background-color:crimson;
+}
+50%{
+left:300px;
+background-color:gold;
+}
+100%{
+left:0;
+background-color:crimson;
+}
+}
+</style>
+</head>
+<body>
+<!-- Navigation Bar -->
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="C:\Users\PartosaPC10\Documents\10-DIAMOND\HINLO\HINLO\about me.hinlo.html">About</a></li>
+<li class="dropdown"><a href= "Gallery"</a></li>
+<div class="dropdown-content">
+<a href=#"gallery">Photos</a>
+
+<li><a href="Activity5.html">Contact</a></li>
+</ul>
+</nav>
+<h1 style="text-align:center;"> Sheki's Transitions and Animations
+</h1>
+<!-- Transformation Section -->
+<div class="transform-box">
+Hover Me
+</div>
+<!-- Animation Section -->
+<div class="animation-box"></div>
+</body>
+</html> 
